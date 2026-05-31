@@ -1,0 +1,14 @@
+{
+  "name": "image-search-tool",
+  "version": "1.0.0",
+  "description": "Image searcher with resize and download",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "node backend/server.js",
+    "dev:frontend": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
